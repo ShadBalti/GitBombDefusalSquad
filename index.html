@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Git Bomb Defusal Squad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'caution-yellow': '#F4D03F',
+              'carbon-black': '#1C1C1C',
+              'alarm-red': '#E74C3C',
+              'terminal-green': '#00FF41',
+            },
+            fontFamily: {
+              'stencil': ['"Black Ops One"', 'cursive'],
+              'mono': ['"Share Tech Mono"', 'monospace'],
+              'terminal': ['"VT323"', 'monospace'],
+            },
+            animation: {
+              'heartbeat': 'heartbeat 1.5s ease-in-out infinite',
+              'scanline': 'scanline 8s linear infinite',
+              'blink': 'blink 1s step-end infinite',
+            },
+            keyframes: {
+              heartbeat: {
+                '0%, 100%': { transform: 'scale(1)', boxShadow: '0 0 0 0 rgba(231, 76, 60, 0.7)' },
+                '50%': { transform: 'scale(1.05)', boxShadow: '0 0 20px 10px rgba(231, 76, 60, 0)' },
+              },
+              scanline: {
+                '0%': { transform: 'translateY(-100%)' },
+                '100%': { transform: 'translateY(100%)' }
+              },
+              blink: {
+                '0%, 100%': { opacity: '1' },
+                '50%': { opacity: '0' }
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #111;
+        background-image: 
+          linear-gradient(0deg, transparent 24%, rgba(255, 255, 255, .05) 25%, rgba(255, 255, 255, .05) 26%, transparent 27%, transparent 74%, rgba(255, 255, 255, .05) 75%, rgba(255, 255, 255, .05) 76%, transparent 77%, transparent),
+          linear-gradient(90deg, transparent 24%, rgba(255, 255, 255, .05) 25%, rgba(255, 255, 255, .05) 26%, transparent 27%, transparent 74%, rgba(255, 255, 255, .05) 75%, rgba(255, 255, 255, .05) 76%, transparent 77%, transparent);
+        background-size: 50px 50px;
+      }
+      .hazard-stripe {
+        background: repeating-linear-gradient(
+          45deg,
+          #F4D03F,
+          #F4D03F 10px,
+          #1C1C1C 10px,
+          #1C1C1C 20px
+        );
+      }
+      .crt-overlay {
+        pointer-events: none;
+        background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+        background-size: 100% 2px, 3px 100%;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-markdown": "https://aistudiocdn.com/react-markdown@^10.1.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/"
+  }
+}
+</script>
+</head>
+  <body class="text-gray-200 overflow-x-hidden">
+    <div id="root"></div>
+  </body>
+</html>
